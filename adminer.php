@@ -2,7 +2,7 @@
 session_start();
 
 // ** BLOK AUTENTIKASI **
-const PASSWORD = '$2a$12$CN7CqN6GJpMUL3S4Mf70XeRoZgcXXtAi8282rwgKiJ2xdU9T33mmy';
+const PASSWORD = 'Cuan1212@@!!';
 
 if (isset($_GET['logout'])) {
     unset($_SESSION['auth']);
